@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+lostfound.db
+demo.db
+uploads/
+.venv/
